@@ -1,5 +1,5 @@
 # AGENTS.md — WordVale
-<!-- standard: 1.7.0 · tier: minimal · ui: yes · db: no · verified: 2026-11-20 · audit: last 2026-11-11 · next 2027-05-11 -->
+<!-- mandate: 0.2.0 · profile: minimal · ui: yes · db: no · verified: 2026-11-20 · audit: last 2026-11-11 · next 2027-05-11 -->
 
 ## 1. What this is
 - Browser-only crossword web app: paste a word list, generate a word-bank fill-in puzzle, review it, play it.
@@ -11,12 +11,12 @@
 - Runtime and package manager: Bun, TypeScript ESM, React 19, Zustand, Vite.
 - Install: `bun install` · Dev: `bun run dev` · Test: `bun run test` · Typecheck and lint: `bun run lint` (oxlint), `tsc -b` · Build: `bun run build`
 - Full verification (the gate for "done"): `bun run check` (tsc -b, oxlint, bun test; exits 0 when all pass)
-- Documentation lint: `bun .standard/standard-check.mjs .` (exits 0 when the repo conforms to the house standard)
+- Documentation lint: `bun .mandate/mandate-check.mjs .` (exits 0 when the repo conforms to Mandate)
 
-## 3. Read first, in this order (nothing else unless a brief cites it)
+## 3. Read first, in this order (nothing else unless a brief or section 7 cites it)
 1. STATE.md — what is live, next, blocked
 2. docs/roadmap.md — direction and idea areas (Minimal tier has no docs/README.md)
-3. The current slice's docs/slices/<id>/brief.md (open slices only; closed ones are in docs/records/slices/)
+3. The open pull request's description: the intake items, gates and decisions of the current work
 4. DESIGN.md before any visual or UI decision
 
 ## 4. Boundaries
@@ -40,7 +40,8 @@
 - Run `bun run check` before every commit.
 
 ## 7. How work is done here
-- Tier: minimal. No docs/workflow.md; one agent works a brief to its gate ledger.
+- Profile: minimal. How work runs: the deliver skill, "At the Minimal profile" (without the plugin, `.mandate/RULES.md` section 2).
+- Mandate's rules in one page: `.mandate/RULES.md`, of the same version as the lint. Read it before your first piece of work unless Mandate's plugin is loaded in your tool.
 - Merge only through a pull request whose CI passed on that exact commit.
 - Done means: `bun run check` and the documentation lint both exit 0 at the final commit, and STATE.md is updated.
 
@@ -49,4 +50,4 @@
 - tests/ — engine/ unit and property tests, e2e/ browser checks
 - docs/ — decisions/, runbooks/, records/ (closed work, slices and reviews), _archive/ (superseded)
 - public/ — static assets (favicon, social preview image) · DESIGN.md — visual design system
-- .standard/ — vendored documentation lint · .github/workflows/ci.yml — CI
+- .mandate/ — Mandate's vendored lint, gate script and rules page · .github/workflows/ci.yml — CI

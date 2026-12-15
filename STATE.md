@@ -1,6 +1,6 @@
 # STATE — WordVale
 <!-- layer: state · status: living · budget: 80 lines -->
-verified: 2026-11-20 at 8de5973 by bun run check exit 0 and the 1.7.0 lint at 0 FAIL, 11 WARN (dead links inside records and archive); CI checks on pull request 4 read (all pass); PR list read (none open)
+verified: 2026-12-15 at 76cac2be7 by bun run check exit 0 and the Mandate 0.2.0 lint at 0 FAIL, on the pull request that moved this repository to Mandate 0.2.0
 
 ## Now
 - Adopted the house standard at Minimal tier (PR #1, merged 2026-10-06): AGENTS.md, STATE.md, roadmap, records and archive, CI with the lint required on main.
